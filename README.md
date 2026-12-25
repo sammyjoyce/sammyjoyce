@@ -6,6 +6,8 @@ I design and build software products and AI systems. My work spans product desig
 
 I fine-tune and evaluate language models, build systems that coordinate AI agents, and integrate AI into software products.
 
+[sammyjoyce.com](https://sammyjoyce.com) has my writing and a [lab](https://sammyjoyce.com/lab) of small interactive studies, such as [when adding reviewers makes a verdict more reliable](https://sammyjoyce.com/lab/quorum).
+
 ## Selected public projects
 
 - [openquick](https://github.com/sammyjoyce/openquick) — A platform for hosting private web applications, with identity, storage, realtime data, and deployment tools.
